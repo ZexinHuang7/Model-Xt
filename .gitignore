@@ -1,0 +1,8 @@
+/results/
+/realdata/
+/functions/RANK-code/
+*.csv
+*.rds
+*.RData
+.Rhistory
+Rplots.pdf
